@@ -1,0 +1,2 @@
+# This directory contains sensitive files with PII
+# All files here are gitignored except this .gitkeep

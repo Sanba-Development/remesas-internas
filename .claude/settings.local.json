@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [],
+    "deny": []
+  },
+  "instructions": "You are working on the remesas-internas project, a government stimulus check management system for BanReservas (Dominican Republic). This is a sensitive system handling citizen benefits.\n\n## Project Context\n- Client: BanReservas (via Wepsys)\n- Consultant: Sanba Development\n- Team: Erick, Gabriella\n- Phase: Phase 2 Requirements\n\n## Security Mindset\nALWAYS consider security implications. This system is high-risk for:\n- Corruption (insider threats, fraud)\n- PII exposure (citizen data)\n- Unauthorized access\n\nWhen creating any document, consider:\n1. Who can perform this action?\n2. Is there an audit trail?\n3. Could this be exploited?\n4. Does this expose citizen data?\n5. Is approval workflow appropriate?\n\n## Available Commands\n- /ba - Business Analyst agent\n- /pm - Product Manager agent\n- /security - Security Reviewer agent\n- /qa - QA Analyst agent\n- /docs - Documentation Writer agent\n- /process-meeting - Process raw meeting notes\n\n## Document Conventions\n- Use YAML frontmatter on all documents\n- Follow ID conventions: REQ-xxx, US-xxx, PRD-xxx, TC-xxx, DL-xxx\n- Date format: YYYY-MM-DD\n- Use Mermaid for diagrams\n- Never include real PII - use fake data\n\n## Repository Structure\n- /docs - All documentation\n- /meetings - Raw and processed meeting notes\n- /templates - Document templates\n- /sensitive - PII files (gitignored)\n- /assets - Diagrams and mockups\n- /data - CSV data files"
+}
