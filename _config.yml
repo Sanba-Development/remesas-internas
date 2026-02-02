@@ -1,0 +1,20 @@
+# Jekyll configuration for GitHub Pages
+title: Remesas Internas - Documentación
+description: Base de conocimiento de requerimientos para el proyecto Remesas Internas de BanReservas
+theme: jekyll-theme-cayman
+lang: es
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# GitHub Pages source
+source: docs
+
+# Exclude from processing
+exclude:
+  - README.md
+  - CLAUDE.md
+  - PENDING.md
+  - meetings/raw/
+  - templates/
