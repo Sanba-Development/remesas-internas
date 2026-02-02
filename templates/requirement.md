@@ -1,86 +1,89 @@
 ---
 id: REQ-000
-title: "Requirement Title"
+title: "Título del Requerimiento"
+type: ""  # business | technical | infrastructure
 status: draft
 shareable: true
 sensitivity: internal
-author: erick | gabriella
+author: ""
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 security_review: pending
+supports: []      # IDs de requerimientos padre que este soporta
+supported_by: []  # IDs de requerimientos hijo que soportan este
 related: []
 tags: []
-source: ""  # Meeting ID or document where this originated
+source: ""  # ID de reunión o documento de origen
 ---
 
-# REQ-000: Requirement Title
+# REQ-000: Título del Requerimiento
 
-## Summary
+## Resumen
 
-Brief description of the requirement.
+Breve descripción del requerimiento.
 
-## Business Context
+## Contexto de Negocio
 
-Why is this requirement needed? What business problem does it solve?
+¿Por qué se necesita este requerimiento? ¿Qué problema de negocio resuelve?
 
-## Detailed Description
+## Descripción Detallada
 
-Comprehensive description of what is required.
+Descripción completa de lo que se requiere.
 
-## Acceptance Criteria
+## Criterios de Aceptación
 
-- [ ] Criterion 1
-- [ ] Criterion 2
-- [ ] Criterion 3
+- [ ] Criterio 1
+- [ ] Criterio 2
+- [ ] Criterio 3
 
-## Assumptions
-
--
-
-## Dependencies
+## Supuestos
 
 -
 
-## Out of Scope
+## Dependencias
 
 -
 
-## Security Checklist
+## Fuera de Alcance
 
-### Authorization
-- [ ] Who can perform this action?
-- [ ] Roles/permissions defined?
+-
 
-### Accountability
-- [ ] Audit trail exists?
-- [ ] Actions traceable to user?
+## Checklist de Seguridad
 
-### Corruption Risk
-- [ ] Exploitation potential assessed?
-- [ ] Insider threat considered?
+### Autorización
+- [ ] ¿Quién puede realizar esta acción?
+- [ ] ¿Roles/permisos definidos?
 
-### PII Risk
-- [ ] Citizen data exposure reviewed?
-- [ ] Data minimization applied?
+### Trazabilidad
+- [ ] ¿Existe registro de auditoría?
+- [ ] ¿Las acciones son trazables al usuario?
 
-### Approval Workflow
-- [ ] Four-eyes principle applied?
-- [ ] Self-approval prevented?
+### Riesgo de Uso Indebido
+- [ ] ¿Se evaluó el potencial de mal uso?
+- [ ] ¿Se consideró el escenario de amenaza interna?
 
-### Bad Faith Scenarios
-- [ ] Malicious employee scenario considered?
-- [ ] Credential compromise scenario considered?
+### Riesgo de PII
+- [ ] ¿Se revisó la exposición de datos de ciudadanos?
+- [ ] ¿Se aplicó minimización de datos?
 
-## Security Notes
+### Flujo de Aprobación
+- [ ] ¿Se aplica principio de cuatro ojos?
+- [ ] ¿Se previene la auto-aprobación?
 
-<!-- Any specific security concerns or mitigations -->
+### Escenarios de Mala Fe
+- [ ] ¿Se consideró escenario de empleado malintencionado?
+- [ ] ¿Se consideró escenario de compromiso de credenciales?
 
-## Open Questions
+## Notas de Seguridad
+
+<!-- Cualquier preocupación o mitigación de seguridad específica -->
+
+## Preguntas Abiertas
 
 - [ ]
 
-## Change History
+## Historial de Cambios
 
-| Date | Author | Change |
-|------|--------|--------|
-|      |        | Initial draft |
+| Fecha | Autor | Cambio |
+|-------|-------|--------|
+|       |       | Borrador inicial |
